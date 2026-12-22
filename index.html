@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>start.indriver.io — GitHub Pages Subdomain Takeover PoC</title>
+  <style>
+    body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b1020;color:#d7e0ff;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .card{background:#111830;border:2px solid #2b5cff;border-radius:12px;padding:2rem 3rem;max-width:640px;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+    h1{margin:0 0 .5rem;font-size:1.4rem;color:#7dd3fc}
+    p{margin:.35rem 0;font-size:.95rem;color:#9fb4e6}
+    .ok{color:#4ade80;font-weight:600}
+    .meta{font-size:.8rem;color:#6b7ea8}
+    code{background:#0b1020;padding:2px 6px;border-radius:4px;color:#fbbf24}
+    .beacon{visibility:hidden}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>✅ start.indriver.io</h1>
+    <p><span class="ok">GitHub Pages subdomain takeover — PoC page</span></p>
+    <p>Dangling CNAME: <code>start.indriver.io → indriver.github.io</code></p>
+    <p>Claimed by: <code>hiteshvramnani/indriver.github.io</code></p>
+    <p class="meta">Rendered at: <span id="t"></span></p>
+    <script>document.getElementById('t').textContent = new Date().toUTCString() + ' (UTC)';</script>
+    <p class="meta">Visitor beacon: <img class="beacon" src="https://jiuemoukbhyzzcoemttdd56hnx5fabvpr.oast.fun/track?u=start-indriver-io&r=indriver.github.io" alt=""></p>
+  </div>
+</body>
+</html>
